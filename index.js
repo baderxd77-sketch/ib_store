@@ -42,4 +42,4 @@ client.on('messageCreate', async (message) => {
   }
 });
 
-client.login('هنا_التوكن');
+client.login(process.env.TOKEN);
